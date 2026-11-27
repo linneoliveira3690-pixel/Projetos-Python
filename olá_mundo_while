@@ -1,0 +1,9 @@
+import os
+os.system("cls")
+
+frase= "Ola_mundo"
+i=1
+
+while i <=10:
+    print(f" {frase}")
+    i+=1

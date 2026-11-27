@@ -1,0 +1,9 @@
+import os
+os.system ("cls")
+
+print ("tabuada")
+print("-------------------")
+
+numero= int (input("Insira o numero da tabuada que você deseja: "))
+for i in range (11):
+    print(f"{i} x {numero} = {i * numero} ")
